@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Descubra Sua Inteligência</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f0f2f5;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1,h2{
+    text-align:center;
+}
+
+.card{
+    background:#eef4ff;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.pergunta{
+    background:#f8f8f8;
+    padding:15px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.outro{
+    display:none;
+    margin-top:10px;
+}
+
+input[type="text"]{
+    width:100%;
+    padding:8px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    display:block;
+    margin:25px auto;
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#resultado{
+    margin-top:20px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Tipos de Inteligência</h1>
+
+<div class="card">
+<h2>📚 Linguística</h2>
+<p>Facilidade para falar, ler e escrever.</p>
+</div>
+
+<div class="card">
+<h2>🧠 Lógico-Matemática</h2>
+<p>Facilidade para lógica, cálculos e problemas.</p>
+</div>
+
+<div class="card">
+<h2>🎨 Espacial</h2>
+<p>Facilidade para desenhos, mapas e imagens.</p>
+</div>
+
+<div class="card">
+<h2>🎵 Musical</h2>
+<p>Facilidade para ritmos e músicas.</p>
+</div>
+
+<div class="card">
+<h2>⚽ Corporal</h2>
+<p>Habilidade física e coordenação.</p>
+</div>
+
+<div class="card">
+<h2>🤝 Interpessoal</h2>
+<p>Boa comunicação com outras pessoas.</p>
+</div>
+
+<div class="card">
+<h2>🪞 Intrapessoal</h2>
+<p>Autoconhecimento e reflexão.</p>
+</div>
+
+<div class="card">
+<h2>🌳 Naturalista</h2>
+<p>Interesse pela natureza e animais.</p>
+</div>
+
+<h1>Quiz</h1>
+
+<form id="quiz">
+
+<!-- PERGUNTA 1 -->
+<div class="pergunta">
+<p>1. O que você mais gosta de fazer?</p>
+<input type="radio" name="q1" value="linguistica"> Ler livros<br>
+<input type="radio" name="q1" value="logica"> Resolver enigmas<br>
+<input type="radio" name="q1" value="musical"> Ouvir música<br>
+<input type="radio" name="q1" value="outro"> Outro
+
+<div class="outro" id="outro1">
+<input type="text" placeholder="O que você gosta de fazer?">
+</div>
+</div>
+
+<!-- PERGUNTA 2 -->
+<div class="pergunta">
+<p>2. Qual matéria você prefere?</p>
+<input type="radio" name="q2" value="logica"> Matemática<br>
+<input type="radio" name="q2" value="linguistica"> Português<br>
+<input type="radio" name="q2" value="naturalista"> Ciências<br>
+<input type="radio" name="q2" value="outro"> Outro
+
+<div class="outro" id="outro2">
+<input type="text" placeholder="Digite sua matéria favorita">
+</div>
+</div>
+
+<!-- PERGUNTA 3 -->
+<div class="pergunta">
+<p>3. Como você passa seu tempo livre?</p>
+<input type="radio" name="q3" value="corporal"> Esportes<br>
+<input type="radio" name="q3" value="musical"> Música<br>
+<input type="radio" name="q3" value="interpessoal"> Amigos<br>
+<input type="radio" name="q3" value="outro"> Outro
+
+<div class="outro" id="outro3">
+<input type="text" placeholder="Digite sua atividade favorita">
+</div>
+</div>
+
+<!-- PERGUNTA 4 -->
+<div class="pergunta">
+<p>4. O que você acha mais fácil?</p>
+<input type="radio" name="q4" value="espacial"> Desenhar<br>
+<input type="radio" name="q4" value="logica"> Resolver problemas<br>
+<input type="radio" name="q4" value="linguistica"> Explicar ideias<br>
+<input type="radio" name="q4" value="outro"> Outro
+
+<div class="outro" id="outro4">
+<input type="text" placeholder="Digite sua resposta">
+</div>
+</div>
+
+<!-- PERGUNTA 5 -->
+<div class="pergunta">
+<p>5. O que mais chama sua atenção?</p>
+<input type="radio" name="q5" value="naturalista"> Natureza<br>
+<input type="radio" name="q5" value="musical"> Sons<br>
+<input type="radio" name="q5" value="espacial"> Imagens<br>
+<input type="radio" name="q5" value="outro"> Outro
+
+<div class="outro" id="outro5">
+<input type="text" placeholder="Digite sua resposta">
+</div>
+</div>
+
+<!-- PERGUNTA 6 -->
+<div class="pergunta">
+<p>6. Como você prefere aprender?</p>
+<input type="radio" name="q6" value="linguistica"> Lendo<br>
+<input type="radio" name="q6" value="corporal"> Fazendo<br>
+<input type="radio" name="q6" value="interpessoal"> Com alguém ensinando<br>
+<input type="radio" name="q6" value="outro"> Outro
+
+<div class="outro" id="outro6">
+<input type="text" placeholder="Digite sua resposta">
+</div>
+</div>
+
+<!-- PERGUNTA 7 -->
+<div class="pergunta">
+<p>7. Qual frase combina mais com você?</p>
+<input type="radio" name="q7" value="intrapessoal"> Gosto de refletir<br>
+<input type="radio" name="q7" value="interpessoal"> Gosto de ajudar pessoas<br>
+<input type="radio" name="q7" value="logica"> Gosto de descobrir como tudo funciona<br>
+<input type="radio" name="q7" value="outro"> Outro
+
+<div class="outro" id="outro7">
+<input type="text" placeholder="Digite sua frase">
+</div>
+</div>
+
+<!-- PERGUNTA 8 -->
+<div class="pergunta">
+<p>8. Qual atividade parece mais divertida?</p>
+<input type="radio" name="q8" value="espacial"> Desenhar<br>
+<input type="radio" name="q8" value="musical"> Compor música<br>
+<input type="radio" name="q8" value="naturalista"> Explorar a natureza<br>
+<input type="radio" name="q8" value="outro"> Outro
+
+<div class="outro" id="outro8">
+<input type="text" placeholder="Digite sua atividade">
+</div>
+</div>
+
+<button type="button" onclick="resultadoQuiz()">
+Descobrir Minha Inteligência
+</button>
+
+</form>
+
+<div id="resultado"></div>
+
+</div>
+
+<script>
+// Mostrar ou esconder campos "Outro"
+for(let i=1;i<=8;i++){
+
+document.querySelectorAll(`input[name="q${i}"]`).forEach(opcao=>{
+
+opcao.addEventListener("change",()=>{
+
+const campo=document.getElementById(`outro${i}`);
+
+if(opcao.value==="outro" && opcao.checked){
+campo.style.display="block";
+}else if(opcao.checked){
+campo.style.display="none";
+}
+
+});
+
+});
+
+}
+
+function resultadoQuiz(){
+
+let pontos={};
+
+const respostas=document.querySelectorAll('input[type="radio"]:checked');
+
+if(respostas.length<8){
+document.getElementById("resultado").innerHTML=
+"⚠️ Responda todas as perguntas!";
+return;
+}
+
+respostas.forEach(r=>{
+if(r.value!=="outro"){
+pontos[r.value]=(pontos[r.value]||0)+1;
+}
+});
+
+let maior="";
+let max=0;
+
+for(let tipo in pontos){
+if(pontos[tipo]>max){
+max=pontos[tipo];
+maior=tipo;
+}
+}
+
+const nomes={
+linguistica:"📚 Inteligência Linguística",
+logica:"🧠 Inteligência Lógico-Matemática",
+espacial:"🎨 Inteligência Espacial",
+musical:"🎵 Inteligência Musical",
+corporal:"⚽ Inteligência Corporal-Cinestésica",
+interpessoal:"🤝 Inteligência Interpessoal",
+intrapessoal:"🪞 Inteligência Intrapessoal",
+naturalista:"🌳 Inteligência Naturalista"
+};
+
+if(maior===""){
+document.getElementById("resultado").innerHTML=
+"⭐ Você escolheu muitas opções 'Outro'.";
+return;
+}
+
+document.getElementById("resultado").innerHTML=
+"🎉 Sua inteligência predominante é:<br><br>"+nomes[maior];
+}
+</script>
+
+<footer style="
+text-align:center;
+margin-top:40px;
+padding:20px;
+background:linear-gradient(135deg,#4f8cff,#7b68ee);
+color:white;
+border-radius:15px;
+">
+
+<h2>🌟 Sobre o Site</h2>
+
+<p><strong>Criador:</strong> Jose Luan</p>
+
+<p><strong>Data de criação:</strong> 10 de Junho de 2026</p>
+
+<p>Site desenvolvido para apresentar os diferentes tipos de inteligência e ajudar os visitantes a descobrir qual é a sua inteligência predominante.</p>
+
+<p>© 2026 Jose Luan</p>
+
+</footer></body>
+  </html>
